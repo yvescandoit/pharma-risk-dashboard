@@ -1,0 +1,10 @@
+"Ticker","Company","SubSector","IsBenchmark"
+"LLY","Eli Lilly","Big Pharma",FALSE
+"PFE","Pfizer","Big Pharma",FALSE
+"MRK","Merck","Big Pharma",FALSE
+"JNJ","Johnson & Johnson","Big Pharma",FALSE
+"ABBV","AbbVie","Biotech",FALSE
+"AMGN","Amgen","Biotech",FALSE
+"BMY","Bristol Myers Squibb","Big Pharma",FALSE
+"GILD","Gilead Sciences","Biotech",FALSE
+"XLV","Health Care Select Sector SPDR Fund","Benchmark (ETF)",TRUE
